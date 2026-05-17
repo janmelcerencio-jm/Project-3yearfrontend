@@ -1,0 +1,6 @@
+/* 1. External dependencies */
+@import "leaflet/dist/leaflet.css";
+
+/* 2. Tailwind Core */
+@import "tailwindcss";
+
